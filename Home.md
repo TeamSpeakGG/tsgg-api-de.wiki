@@ -1,1 +1,1 @@
-Welcome to the tsgg-api-de wiki!
+Willkommen zum Wiki der TeamSpeak.gg-API. Anbei findest du die Dokumentation der Endpoints. Generelle Informationen findest du in unserem [Helpcenter](https://help.teamspeak.gg). 
